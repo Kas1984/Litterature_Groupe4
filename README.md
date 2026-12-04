@@ -1,1 +1,1 @@
-# Litterature_Groupe4
+Drone image acquisition for the Korhogo botanical garden will be carried out using a DJI Mavic 3 Multispectral platform (RedEdge, NIR, Red and Green bands) equipped with a calibrated RGB sensor, flown at a constant altitude chosen to yield a ground sampling distance fine enough to resolve individual crown boundaries. October 15th, 2026 the flight plan will specify forward and side overlap of at least 75 percent and 60 percent respectively. The Kp index (Planetary K-index) was 3.3 # Litterature_Groupe4
